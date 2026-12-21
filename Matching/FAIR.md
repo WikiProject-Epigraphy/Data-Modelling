@@ -1,33 +1,33 @@
 | Wikidata item | FAIR | Other vocabularies |
 |---|---|---|
-| [Q125323109](https://www.wikidata.org/wiki/Q125323109); [Q88398998](https://www.wikidata.org/wiki/Q88398998) | [Honorary](https://ontology.inscriptiones.org/type_of_inscription/Honorary) | [honorific inscription](https://www.eagle-network.eu/voc/typeins/lod/69.html) |
-| [Q126733444](https://www.wikidata.org/wiki/Q126733444) | [Honorary](https://ontology.inscriptiones.org/type_of_inscription/Honorary) | |
-| [Q126733450](https://www.wikidata.org/wiki/Q126733450) | [Honorary](https://ontology.inscriptiones.org/type_of_inscription/Honorary) | |
-| [Q9252945](https://www.wikidata.org/wiki/Q9252945) | [Elogium](https://ontology.inscriptiones.org/type_of_inscription/Elogium) | |
-| [Q142324186](https://www.wikidata.org/wiki/Q142324186) | [Commemorative](https://ontology.inscriptiones.org/type_of_inscription/Commemorative) | |
-| [Q115160295](https://www.wikidata.org/wiki/Q115160295); [Q142111723](https://www.wikidata.org/wiki/Q142111723) | [Didascalic](https://ontology.inscriptiones.org/type_of_inscription/Didascalic) | |
-| [Q126733433](https://www.wikidata.org/wiki/Q126733433) | [Quotation](https://ontology.inscriptiones.org/type_of_inscription/Quotation) | |
-| [Q142112556](https://www.wikidata.org/wiki/Q142112556) | [Writing practice](https://ontology.inscriptiones.org/type_of_inscription/Writing_practice) | |
-| [Q998818](https://www.wikidata.org/wiki/Q998818) | [Abecedarium](https://ontology.inscriptiones.org/type_of_inscription/Abecedarium) | |
-| [Q126733425](https://www.wikidata.org/wiki/Q126733425) | [Acclamation](https://ontology.inscriptiones.org/type_of_inscription/Acclamation) | |
-| [Q142145089](https://www.wikidata.org/wiki/Q142145089) | [Exhortation](https://ontology.inscriptiones.org/type_of_inscription/Exhortation) | |
-| [Q142140647](https://www.wikidata.org/wiki/Q142140647) | [Entertainment](https://ontology.inscriptiones.org/type_of_inscription/Entertainment) | |
-| [Q142144889](https://www.wikidata.org/wiki/Q142144889) | [Expressive](https://ontology.inscriptiones.org/type_of_inscription/Expressive) | |
-| [Q126733490](https://www.wikidata.org/wiki/Q126733490) | [Explicit](https://ontology.inscriptiones.org/type_of_inscription/Explicit) | [Texte Érotique](https://www.eagle-network.eu/voc/typeins/lod/134.html) |
-| [Q142145180](https://www.wikidata.org/wiki/Q142145180) | [Explicit](https://ontology.inscriptiones.org/type_of_inscription/Explicit) | |
-| [Q142145458](https://www.wikidata.org/wiki/Q142145458) | [Greeting](https://ontology.inscriptiones.org/type_of_inscription/Greeting) | |
-| [Q142145882](https://www.wikidata.org/wiki/Q142145882) | [Insult](https://ontology.inscriptiones.org/type_of_inscription/Insult) | |
-| [Q142146591](https://www.wikidata.org/wiki/Q142146591) | [Joke](https://ontology.inscriptiones.org/type_of_inscription/Joke) | |
-| [Q90766967](https://www.wikidata.org/wiki/Q90766967); [Q126733495](https://www.wikidata.org/wiki/Q126733495) | [Building](https://ontology.inscriptiones.org/type_of_inscription/Building_inscription) | [oper. publ. priv.que](https://www.eagle-network.eu/voc/typeins/lod/263.html) |
-| [Q125323760](https://www.wikidata.org/wiki/Q125323760) | [Religious](https://ontology.inscriptiones.org/type_of_inscription/Religious) | [sacred](https://www.eagle-network.eu/voc/typeins/lod/79.html) |
-| [Q126733445](https://www.wikidata.org/wiki/Q126733445) | [Dedication](https://ontology.inscriptiones.org/type_of_inscription/Dedication) | |
-| [Q142336963](https://www.wikidata.org/wiki/Q142336963) | [Invocation](https://ontology.inscriptiones.org/type_of_inscription/Invocation) | |
-| [Q484692](https://www.wikidata.org/wiki/Q484692) | [Hymn](https://ontology.inscriptiones.org/type_of_inscription/Hymn) | |
-| [Q1365135](https://www.wikidata.org/wiki/Q1365135) | [Dedication](https://ontology.inscriptiones.org/type_of_inscription/Dedication) | |
-| [Q142193702](https://www.wikidata.org/wiki/Q142193702) | [Agonistic inscription](https://ontology.inscriptiones.org/type_of_inscription/Agonistic_inscription) | |
-| [Q121614747](https://www.wikidata.org/wiki/Q121614747); [Q126733487](https://www.wikidata.org/wiki/Q126733487); [Q126733446](https://www.wikidata.org/wiki/Q126733446) | [Funerary](https://ontology.inscriptiones.org/type_of_inscription/Funerary) | [funerary](https://www.eagle-network.eu/voc/typeins/lod/92.html) |
-| [Q126733491](https://www.wikidata.org/wiki/Q126733491) | [Souvenir inscription](https://ontology.inscriptiones.org/type_of_inscription/Souvenir_inscription) | |
-| [Q125323565](https://www.wikidata.org/wiki/Q125323565) | boundary (non funerary) | |
-| [Q109411](https://www.wikidata.org/wiki/Q109411) | | [curse](https://www.eagle-network.eu/voc/typeins/lod/76.html) |
-| [Q133492](https://www.wikidata.org/wiki/Q133492) | | [letter](https://www.eagle-network.eu/voc/typeins/lod/402.html) |
-| [Q193121](https://www.wikidata.org/wiki/Q193121) | | [epigram](https://www.eagle-network.eu/voc/typeins/lod/368.html) |
+| [honorary inscription (Q125323109)](https://www.wikidata.org/wiki/Q125323109): type of inscription in epigraphy; [honorific decree (Q88398998)](https://www.wikidata.org/wiki/Q88398998): type of honorary inscription conferring honours by decree | [Honorary](https://ontology.inscriptiones.org/type_of_inscription/Honorary) | [honorific inscription](https://www.eagle-network.eu/voc/typeins/lod/69.html) |
+| [statue dedication (Q126733444)](https://www.wikidata.org/wiki/Q126733444): type of inscription in epigraphy | [Honorary](https://ontology.inscriptiones.org/type_of_inscription/Honorary) | |
+| [imperial tribute (Q126733450)](https://www.wikidata.org/wiki/Q126733450): type of inscription in epigraphy | [Honorary](https://ontology.inscriptiones.org/type_of_inscription/Honorary) | |
+| [elogium (Q9252945)](https://www.wikidata.org/wiki/Q9252945): funerary inscription in Ancient Rome | [Elogium](https://ontology.inscriptiones.org/type_of_inscription/Elogium) | |
+| [commemorative inscription (Q142324186)](https://www.wikidata.org/wiki/Q142324186): inscription on a plate or tablet, fixed to a surface or freestanding, commemorating an event, person, place, etc. | [Commemorative](https://ontology.inscriptiones.org/type_of_inscription/Commemorative) | |
+| [educational text (Q115160295)](https://www.wikidata.org/wiki/Q115160295): no description; [didascalic inscription (Q142111723)](https://www.wikidata.org/wiki/Q142111723): Type of inscriptions related to the educational or instructional activities | [Didascalic](https://ontology.inscriptiones.org/type_of_inscription/Didascalic) | |
+| [literary quote (Q126733433)](https://www.wikidata.org/wiki/Q126733433): type of inscription in epigraphy | [Quotation](https://ontology.inscriptiones.org/type_of_inscription/Quotation) | |
+| [writing practice inscription (Q142112556)](https://www.wikidata.org/wiki/Q142112556): Text related to the practice of writing either individual letters or longer text excerpts | [Writing practice](https://ontology.inscriptiones.org/type_of_inscription/Writing_practice) | |
+| [abecedarium (Q998818)](https://www.wikidata.org/wiki/Q998818): inscription consisting of the letters of an alphabet, usually listed in order | [Abecedarium](https://ontology.inscriptiones.org/type_of_inscription/Abecedarium) | |
+| [acclamation (Q126733425)](https://www.wikidata.org/wiki/Q126733425): type of inscription in epigraphy | [Acclamation](https://ontology.inscriptiones.org/type_of_inscription/Acclamation) | |
+| [exhortatory inscription (Q142145089)](https://www.wikidata.org/wiki/Q142145089): inscription urging or encouraging action or behaviour | [Exhortation](https://ontology.inscriptiones.org/type_of_inscription/Exhortation) | |
+| [Entertainment inscription (Q142140647)](https://www.wikidata.org/wiki/Q142140647): Inscribed text related to a gaming activity, description of game rules or game elements. | [Entertainment](https://ontology.inscriptiones.org/type_of_inscription/Entertainment) | |
+| [interactive text (Q142144889)](https://www.wikidata.org/wiki/Q142144889): type of inscription that invokes interactivity from their readers, with an expectation of provoking positive or negative reactions and emotions | [Expressive](https://ontology.inscriptiones.org/type_of_inscription/Expressive) | |
+| [erotic text (Q126733490)](https://www.wikidata.org/wiki/Q126733490) | [Explicit](https://ontology.inscriptiones.org/type_of_inscription/Explicit) | [Texte Érotique](https://www.eagle-network.eu/voc/typeins/lod/134.html) |
+| [vulgar inscription (Q142145180)](https://www.wikidata.org/wiki/Q142145180): inscriptions containing explicit, obscene or vulgar language, | [Explicit](https://ontology.inscriptiones.org/type_of_inscription/Explicit) | |
+| [greeting text (Q142145458)](https://www.wikidata.org/wiki/Q142145458): inscriptions conveying salutations or well-wishes to others. | [Greeting](https://ontology.inscriptiones.org/type_of_inscription/Greeting) | |
+| [invective text (Q142145882)](https://www.wikidata.org/wiki/Q142145882): inscriptions expressing disdain, offense, or derogatory remarks towards others. | [Insult](https://ontology.inscriptiones.org/type_of_inscription/Insult) | |
+| [jocular text (Q142146591)](https://www.wikidata.org/wiki/Q142146591): inscription containing humorous or witty remarks, anecdotes, or aphorisms. | [Joke](https://ontology.inscriptiones.org/type_of_inscription/Joke) | |
+| [building inscription (Q90766967)](https://www.wikidata.org/wiki/Q90766967): inscriptions on a public or private building; [votive and construction inscription (Q126733495)](https://www.wikidata.org/wiki/Q126733495): type of inscription in epigraphy | [Building](https://ontology.inscriptiones.org/type_of_inscription/Building_inscription) | [oper. publ. priv.que](https://www.eagle-network.eu/voc/typeins/lod/263.html) |
+| [sacred inscription (Q125323760)](https://www.wikidata.org/wiki/Q125323760): inscribed text with a votive, ritual function dedicated to one or more deities | [Religious](https://ontology.inscriptiones.org/type_of_inscription/Religious) | [sacred](https://www.eagle-network.eu/voc/typeins/lod/79.html) |
+| [votive inscription (Q126733445)](https://www.wikidata.org/wiki/Q126733445): type of inscription in epigraphy | [Dedication](https://ontology.inscriptiones.org/type_of_inscription/Dedication) | |
+| [invocative inscription (Q142336963)](https://www.wikidata.org/wiki/Q142336963): Inscription invoking divine or supernatural powers for assistance or protection, petitions or requests addressed to a deity or divine entity. | [Invocation](https://ontology.inscriptiones.org/type_of_inscription/Invocation) | |
+| [hymn (Q484692)](https://www.wikidata.org/wiki/Q484692): combination of text and tune specifically written for the purpose of adoration or prayer | [Hymn](https://ontology.inscriptiones.org/type_of_inscription/Hymn) | |
+| [dedicatory inscription (Q1365135)](https://www.wikidata.org/wiki/Q1365135): type of inscription dedicating an object, structure, or offering to a deity or religious entity | [Dedication](https://ontology.inscriptiones.org/type_of_inscription/Dedication) | |
+| [agonistic inscription (Q142193702)](https://www.wikidata.org/wiki/Q142193702): Inscription praising or honouring individuals who won in athletic and dramatic games, often alongside with a dedication of a statue | [Agonistic inscription](https://ontology.inscriptiones.org/type_of_inscription/Agonistic_inscription) | |
+| [funerary inscription (Q121614747)](https://www.wikidata.org/wiki/Q121614747): inscription commemorating a deceased: elogium, metrical epitaph or epitaph; [funerary or votive inscription (Q126733487)](https://www.wikidata.org/wiki/Q126733487): type of inscription in epigraphy; [metrical epitaph (Q126733446)](https://www.wikidata.org/wiki/Q126733446): type of inscription in epigraphy | [Funerary](https://ontology.inscriptiones.org/type_of_inscription/Funerary) | [funerary](https://www.eagle-network.eu/voc/typeins/lod/92.html) |
+| [touristic inscription (Q126733491)](https://www.wikidata.org/wiki/Q126733491): type of inscription in epigraphy | [Souvenir inscription](https://ontology.inscriptiones.org/type_of_inscription/Souvenir_inscription) | |
+| [boundary inscription (Q125323565)](https://www.wikidata.org/wiki/Q125323565): written text with the function of delimiting a non-burial boundary | boundary (non funerary) | |
+| [curse (Q109411)](https://www.wikidata.org/wiki/Q109411): supernatural hindrance, or incantation intended to bestow such a hindrance | | [curse](https://www.eagle-network.eu/voc/typeins/lod/76.html) |
+| [letter (Q133492)](https://www.wikidata.org/wiki/Q133492): written message from one to another | | [letter](https://www.eagle-network.eu/voc/typeins/lod/402.html) |
+| [epigram (Q193121)](https://www.wikidata.org/wiki/Q193121): brief poem | | [epigram](https://www.eagle-network.eu/voc/typeins/lod/368.html) |

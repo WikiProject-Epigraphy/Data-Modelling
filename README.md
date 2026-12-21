@@ -4,7 +4,7 @@
 This repository collects documentation and concepts about Epigraphic Data Modelling. While [Practical Outcomes]. This includes vocabularies matching such as FAIR Vocabulary, EAGLE and EpiDoc.
 
 
-Querying Wikidata [![Type of inscriptions](graph type of inscription.png)](https://w.wiki/3LdY7)
+Querying Wikidata [![Type of inscriptions]('/Users/annaclaramanieroazzolini/WikiGit/Data-Modelling/graph type of inscription.png')](https://w.wiki/3LdY7)
 ```
 #Type of inscription
 #defaultView:Graph
